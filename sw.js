@@ -3,7 +3,7 @@
  * ここではキャッシュしない。それらは index.html のオフライン地図ダウンロードが
  * "hueday-offline" キャッシュに保存し、このSWは読み出しだけ行う。
  * シェルを更新したら SHELL_VERSION を上げること（上げないと古いシェルが使われ続ける）。 */
-const SHELL_VERSION = "v3";
+const SHELL_VERSION = "v4";
 const SHELL_PREFIX = "hueday-shell-";
 const SHELL_CACHE = SHELL_PREFIX + SHELL_VERSION;
 const SHELL_FILES = [
