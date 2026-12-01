@@ -3,7 +3,7 @@
  * ここではキャッシュしない。それらは index.html のオフライン地図ダウンロードが
  * "hueday-offline" キャッシュに保存し、このSWは読み出しだけ行う。
  * シェルを更新したら SHELL_VERSION を上げること（上げないと古いシェルが使われ続ける）。 */
-const SHELL_VERSION = "v1";
+const SHELL_VERSION = "v2";
 const SHELL_PREFIX = "hueday-shell-";
 const SHELL_CACHE = SHELL_PREFIX + SHELL_VERSION;
 const SHELL_FILES = [
@@ -16,6 +16,7 @@ const SHELL_FILES = [
   "icon-180.png",
   "icon-192.png",
   "icon-512.png",
+  "icon-maskable-512.png",
   "vendor/basemaps.js",
   "vendor/maplibre-gl.css",
   "vendor/maplibre-gl.js",
